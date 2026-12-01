@@ -75,7 +75,7 @@ $('moon').onblur = cancel;
 // Moments / edit photo captions here
 // ==============================
 const captions = [
-    'Your Sweet Smile', 'My Favorite', 'A random moment', 'Just us', 'Somewhere together', 'Late night with you',
+    'Your sweet smile', 'My favorite', 'Just us', 'A random little moment', 'Always my favorite person',
 ];
 captions.forEach((c, i) => {
     let b = document.createElement('button');
